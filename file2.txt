@@ -1,1 +1,10 @@
-fine shyt
+fine shyt.
+
+for feature
+"feat : create about page"
+
+for bug fix
+"fix: addressed some issues"
+
+for structure of code change
+"refactor: chande code structure"
